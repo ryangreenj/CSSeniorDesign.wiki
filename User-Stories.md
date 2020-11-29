@@ -36,3 +36,8 @@ Looking at these plots, it is clear that the software typically used to teach cl
 ![Webex Star Plot](https://github.com/ryangreenj/CSSeniorDesign/blob/master/Assignments/star_plots/webex_starPlot.png)| ![Teams Star Plot](https://github.com/ryangreenj/CSSeniorDesign/blob/master/Assignments/star_plots/teams_starPlot.png) | ![Zoom Star Plot](https://github.com/ryangreenj/CSSeniorDesign/blob/master/Assignments/star_plots/zoom_starPlot.png) | ![Kahoot Star Plot](https://github.com/ryangreenj/CSSeniorDesign/blob/master/Assignments/star_plots/kahoot_starPlot.png)
 ---|---|---|---
 Webex Star Plot | Teams Star Plot | Zoom Star Plot | Kahoot Star Plot
+
+
+   
+
+[Project Description <<](https://github.com/ryangreenj/CSSeniorDesign/wiki/Project-Description) -- [Home](https://github.com/ryangreenj/CSSeniorDesign/wiki) -- [>> Design Diagrams](https://github.com/ryangreenj/CSSeniorDesign/wiki/Design-Diagrams)
