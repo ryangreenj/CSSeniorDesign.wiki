@@ -54,4 +54,4 @@ Email: Carlsojb@mail.uc.edu
 * Machine Learning
 * Distributed/Could Programming
 
-[Self-Assessment-Essays <<](https://github.com/ryangreenj/CSSeniorDesign/wiki/Self-Assessment-Essays) -- [Home](https://github.com/ryangreenj/CSSeniorDesign/wiki) -- [Budget](https://github.com/ryangreenj/CSSeniorDesign/wiki/Budget)
+[Self-Assessment-Essays <<](https://github.com/ryangreenj/CSSeniorDesign/wiki/Self-Assessment-Essays) -- [Home](https://github.com/ryangreenj/CSSeniorDesign/wiki) -- [>> Budget](https://github.com/ryangreenj/CSSeniorDesign/wiki/Budget)
