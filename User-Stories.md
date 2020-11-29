@@ -29,7 +29,10 @@ We have enhanced our user stories to closer match our project direction, with a 
 - I4 - "As a **student**, I want to **give my educator feedback on their teaching content**."
 
 ## Star Plots
+These star plots, compare how similar tools handle the requirements that are to be implemented on our application. For requirements that are met perfectly by the software, the line goes all the way to the outside, while requirements that are not met, are bound to the center. In general, the more blue a plot has, the more that it fits the requirements for our software.
 
+Looking at these plots, it is clear that the software typically used to teach classes at the University of Cincinnati, Webex, Teams, Kahoot, and Zoom, do not meet all of the features that we would like to provide our stakeholders.
+ 
 ![Webex Star Plot](https://github.com/ryangreenj/CSSeniorDesign/blob/master/Assignments/star_plots/webex_starPlot.png)| ![Teams Star Plot](https://github.com/ryangreenj/CSSeniorDesign/blob/master/Assignments/star_plots/teams_starPlot.png) | ![Zoom Star Plot](https://github.com/ryangreenj/CSSeniorDesign/blob/master/Assignments/star_plots/zoom_starPlot.png) | ![Kahoot Star Plot](https://github.com/ryangreenj/CSSeniorDesign/blob/master/Assignments/star_plots/kahoot_starPlot.png)
 ---|---|---|---
 Webex Star Plot | Teams Star Plot | Zoom Star Plot | Kahoot Star Plot
