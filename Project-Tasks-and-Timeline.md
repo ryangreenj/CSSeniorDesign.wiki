@@ -79,3 +79,7 @@ The below table outlines estimates we have set for effort put forth by both stud
 | 14 | Refine the application by making the changes identified above. | 30% | 70% |
 | 15 | Reiterate testing and fixes where necessary. | 50% | 50% |
 | 16 | Release the application and validate its effectiveness through user feedback. | 50% | 50% |
+
+
+
+[Design Diagrams <<](https://github.com/ryangreenj/CSSeniorDesign/wiki/Design-Diagrams) -- [Home](https://github.com/ryangreenj/CSSeniorDesign/wiki) -- [ABET Concerns](https://github.com/ryangreenj/CSSeniorDesign/wiki/ABET-Concerns)
