@@ -53,3 +53,5 @@ Email: Carlsojb@mail.uc.edu
 ### Interests and Projects Sought
 * Machine Learning
 * Distributed/Could Programming
+
+[Self-Assessment-Essays <<](https://github.com/ryangreenj/CSSeniorDesign/wiki/Self-Assessment-Essays) -- [Home](https://github.com/ryangreenj/CSSeniorDesign/wiki) -- [Budget](https://github.com/ryangreenj/CSSeniorDesign/wiki/Budget)
