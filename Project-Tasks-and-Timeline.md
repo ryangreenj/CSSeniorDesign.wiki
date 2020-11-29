@@ -82,4 +82,4 @@ The below table outlines estimates we have set for effort put forth by both stud
 
 
 
-[Design Diagrams <<](https://github.com/ryangreenj/CSSeniorDesign/wiki/Design-Diagrams) -- [Home](https://github.com/ryangreenj/CSSeniorDesign/wiki) -- [ABET Concerns](https://github.com/ryangreenj/CSSeniorDesign/wiki/ABET-Concerns)
+[Design Diagrams <<](https://github.com/ryangreenj/CSSeniorDesign/wiki/Design-Diagrams) -- [Home](https://github.com/ryangreenj/CSSeniorDesign/wiki) -- [>> ABET Concerns](https://github.com/ryangreenj/CSSeniorDesign/wiki/ABET-Concerns)
