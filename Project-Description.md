@@ -7,3 +7,5 @@ This project is our response to the current learning situations caused by the CO
 
 ## Project Description
 We propose a **web-based application** that will serve as a complement or addon to the existing software solutions for educators to use during remote lectures. Educators will be presented with a **dashboard** where they can customize any prompts or questions to send to their students during a lecture. Students will be able to connect to this service from their phones to **participate** in interactive activities that their instructor makes available. From the dashboard, educators will be able to complete tasks such as quickly taking attendance and viewing real-time responses from students to interactive prompts that they release.
+
+[Project Abstract <<](https://github.com/ryangreenj/CSSeniorDesign/wiki/Project-Abstract) -- [Home](https://github.com/ryangreenj/CSSeniorDesign/wiki) -- [>> User Stories](https://github.com/ryangreenj/CSSeniorDesign/wiki/User-Stories)
