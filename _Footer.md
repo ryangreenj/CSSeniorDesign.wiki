@@ -1,1 +1,0 @@
-[>> Project Description ](https://github.com/ryangreenj/CSSeniorDesign/wiki/Project-Description)
