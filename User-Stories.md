@@ -27,3 +27,9 @@ We have enhanced our user stories to closer match our project direction, with a 
 - I2 - "As a **student**, I want to **easily get my teachers attention if something doesn't make sense**."
 - I3 - "As a **student**, I want to **easily get my instructors attention if the class has a problem**."
 - I4 - "As a **student**, I want to **give my educator feedback on their teaching content**."
+
+## Star Plots
+
+![Webex Star Plot](https://github.com/ryangreenj/CSSeniorDesign/blob/master/Assignments/star_plots/webex_starPlot.png)| ![Teams Star Plot](https://github.com/ryangreenj/CSSeniorDesign/blob/master/Assignments/star_plots/teams_starPlot.png) | ![Zoom Star Plot](https://github.com/ryangreenj/CSSeniorDesign/blob/master/Assignments/star_plots/zoom_starPlot.png) | ![Kahoot Star Plot](https://github.com/ryangreenj/CSSeniorDesign/blob/master/Assignments/star_plots/kahoot_starPlot.png)
+---|---|---|---
+Webex Star Plot | Teams Star Plot | Zoom Star Plot | Kahoot Star Plot
