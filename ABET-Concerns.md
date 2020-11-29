@@ -23,3 +23,6 @@
     * Include allowing the user to customize their own experience.
     * Making the system as low-bandwidth as possible.
     * Use internationally accepted and recognized symbols or elements.
+
+
+[Task and Timeline <<](https://github.com/ryangreenj/CSSeniorDesign/wiki/Project-Tasks-and-Timeline) -- [Home](https://github.com/ryangreenj/CSSeniorDesign/wiki) -- [>> Presentations](https://github.com/ryangreenj/CSSeniorDesign/wiki/Presentation)
