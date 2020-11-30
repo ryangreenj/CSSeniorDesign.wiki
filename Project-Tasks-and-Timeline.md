@@ -60,7 +60,6 @@ The following table outlines the tasks and time estimates we have set to work on
 
 # Effort Matrix
 The below table outlines estimates we have set for effort put forth by both students for each task listed.
-## Assignment 6 - Effort Matrix
 | Task | Description | RG Effort | JC Effort |
 | --- | --- | --- | --- |
 | 1 | Research relevant issues that educators and students face with remote learning. | 70% | 30% |
