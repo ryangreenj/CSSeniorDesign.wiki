@@ -1,7 +1,7 @@
 # Appendix
 ## Shared Tasks
-- Weekly meetings to discuss ideas and assignments (60-90 minutes)
 - Weekly individual work on assignments (30-60 minutes)
+- Weekly meetings to discuss ideas and assignments (60-90 minutes)
 - Bi-weekly meeting with advisor (60 minutes)
 
 ## Advisor Meeting Notes
