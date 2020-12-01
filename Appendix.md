@@ -32,8 +32,12 @@
 - Khan Academy web development courses and other learning (10+ hours)
 - Research issues and requirements (3 hours)
 - Research technology and implementation options (5 hours)
+- Iterate on user stories and design diagrams (2 hours)
 
 ## Jake
+- Analyze common tools, for similarities and met requirements (1 hours)
+- Create start plots - Webex, Teams, Zoom, Kahoot (1 hours)
+- Iterate on user stories and design diagrams (2 hours)
 
 ## Resources Used
 - https://www.khanacademy.org/computing/computer-programming/html-css
