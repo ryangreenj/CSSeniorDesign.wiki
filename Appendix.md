@@ -38,6 +38,7 @@
 - Analyze common tools, for similarities and met requirements (1 hours)
 - Create start plots - Webex, Teams, Zoom, Kahoot (1 hours)
 - Iterate on user stories and design diagrams (2 hours)
+- Investigated mobile devices feasibility (2 hours) 
 
 ## Resources Used
 - https://www.khanacademy.org/computing/computer-programming/html-css
