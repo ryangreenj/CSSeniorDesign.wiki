@@ -39,6 +39,7 @@
 - Create start plots - Webex, Teams, Zoom, Kahoot (1 hours)
 - Iterate on user stories and design diagrams (2 hours)
 - Investigated mobile devices feasibility (2 hours) 
+- Design User Interflow (2 hours)
 - Angular and Spring development study/refreshment (5 hours)
 - Start Angular project (3 hours)
 - Start Gradle project (3 hours)
