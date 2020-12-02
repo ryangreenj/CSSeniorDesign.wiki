@@ -35,6 +35,7 @@ For our project, we want to deliver a web-application that will act as a supplem
 2. Responses will be displayed in a way that is easy to interpret and meaningful to the instructor. Some displays include all responses, aggregate data, bar chart, pie charts, etc.
 
 ## Interface Mockup Design
+To create these mockups, we used a free service called [projector.com](https://projector.com).
 
 ### Login/Main Screen
 
