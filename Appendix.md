@@ -33,6 +33,7 @@
 - Research issues and requirements (3 hours)
 - Research technology and implementation options (5 hours)
 - Iterate on user stories and design diagrams (2 hours)
+- Get started learning Angular and Spring development (5+ hours)
 
 ## Jake
 - Analyze common tools, for similarities and met requirements (1 hours)
