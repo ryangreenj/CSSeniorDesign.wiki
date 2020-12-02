@@ -33,6 +33,7 @@
 - Research issues and requirements (3 hours)
 - Research technology and implementation options (5 hours)
 - Iterate on user stories and design diagrams (2 hours)
+- Brainstorm and create interaction flow and [design mockups](https://github.com/ryangreenj/CSSeniorDesign/wiki/Design-Mockup) (4 hours)
 - Get started learning Angular and Spring development (5+ hours)
 
 ## Jake
@@ -41,6 +42,7 @@
 - Iterate on user stories and design diagrams (2 hours)
 - Investigated mobile devices feasibility (2 hours) 
 - Design User Interflow (2 hours)
+- Brainstorm and create interaction flow and [design mockups](https://github.com/ryangreenj/CSSeniorDesign/wiki/Design-Mockup) (4 hours)
 - Angular and Spring development study/refreshment (5 hours)
 - Start Angular project (3 hours)
 - Start Gradle project (3 hours)
