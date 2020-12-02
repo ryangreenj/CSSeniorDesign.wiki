@@ -48,3 +48,5 @@ To create these mockups, we used a free service called [projector.com](https://p
 ### Student Course List Screen
 
 ### Student Active Session Screen (Interact with prompts)
+
+[Presentation <<](https://github.com/ryangreenj/CSSeniorDesign/wiki/Presentation) -- [Home](https://github.com/ryangreenj/CSSeniorDesign/wiki) -- [>> Self Assessment Essays](https://github.com/ryangreenj/CSSeniorDesign/wiki/Self-Assessment-Essays)
