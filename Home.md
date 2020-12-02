@@ -8,6 +8,7 @@
 4. [Project Tasks and Timeline](https://github.com/ryangreenj/CSSeniorDesign/wiki/Project-Tasks-and-Timeline)
 5. [ABET Concerns](https://github.com/ryangreenj/CSSeniorDesign/wiki/ABET-Concerns)
 6. [Status Presentation](https://github.com/ryangreenj/CSSeniorDesign/wiki/Presentation)
+7. [Design Mockup](https://github.com/ryangreenj/CSSeniorDesign/wiki/Design-Mockup)
 7. [Self-Assessment Essays](https://github.com/ryangreenj/CSSeniorDesign/wiki/Self-Assessment-Essays)
 8. [Professional Biographies](https://github.com/ryangreenj/CSSeniorDesign/wiki/Professional-Biographies)
 9. [Budget](https://github.com/ryangreenj/CSSeniorDesign/wiki/Budget)
