@@ -1,3 +1,25 @@
+## Authorization
+### POST - /authorize
+ - Purpose: Authorize existing user
+ - Request:
+   - Headers: `{Content-Type: application/json}`
+   - Body: `{"username": "<username>","password":"<pasword>"}`
+ - Response: 
+   - Code: OK - 200
+   - Body:
+        ```
+        {
+            "jwt":"<jwt_token>",
+            "userResponse": {
+                "id": "<user_id>",
+                "username": "<user_name",
+                "enabled": true,
+                "accountNonExpired": true,
+                "accountNonLocked": true,
+                "credentialsNonExpired": true
+            }
+        }
+        ```
 ## User
 ### POST - /user
  - Purpose: Create new user
