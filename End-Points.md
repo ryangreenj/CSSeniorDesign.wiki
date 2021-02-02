@@ -116,3 +116,12 @@
             }
         ]
         ```
+## Session
+### POST - /course/session
+ - Purpose: Create new session
+ - Request:
+   - Headers: `{Content-Type: application/json, Authorization: Bearer <jwt>}`
+   - Body: `{"courseId":"<course_id>","sessionName":"<session_name>"}`
+ - Response: 
+   - Code: CREATED - 201
+   - Body: TODO - RETURN CourseResponse
