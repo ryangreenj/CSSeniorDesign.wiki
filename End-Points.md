@@ -13,10 +13,10 @@
             "userResponse": {
                 "id": "<user_id>",
                 "username": "<user_name",
-                "enabled": true,
-                "accountNonExpired": true,
-                "accountNonLocked": true,
-                "credentialsNonExpired": true
+                "enabled": true | false,
+                "accountNonExpired": true | false,
+                "accountNonLocked": true | false,
+                "credentialsNonExpired": true | false
             }
         }
         ```
