@@ -12,4 +12,5 @@
 7. [Self-Assessment Essays](https://github.com/ryangreenj/CSSeniorDesign/wiki/Self-Assessment-Essays)
 8. [Professional Biographies](https://github.com/ryangreenj/CSSeniorDesign/wiki/Professional-Biographies)
 9. [Budget](https://github.com/ryangreenj/CSSeniorDesign/wiki/Budget)
-10. [Appendix](https://github.com/ryangreenj/CSSeniorDesign/wiki/Appendix)
+10. [End Points](https://github.com/ryangreenj/CSSeniorDesign/wiki/End-Points)
+11. [Appendix](https://github.com/ryangreenj/CSSeniorDesign/wiki/Appendix)
