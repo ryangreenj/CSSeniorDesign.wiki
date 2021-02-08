@@ -1,7 +1,7 @@
 # Welcome to the E-ducation Wiki!
 
 ### User Documents
-1.
+1.[Instructing a Course](https://github.com/ryangreenj/CSSeniorDesign/wiki/Instructing-a-Course)
 
 
 ### Development Documents
