@@ -1,1 +1,1 @@
-TEMP
+Participating in a course is extremely easy. After joining a course, you just have to click on the course's title to go to the course page. From the course page, any live promptlets (questions) will appear. The promptlets are all in formats that are typically used such as open response, multiple choice, and multiple response and will include instructions with how to answer them. The course's instructors will then be able to see your responses and provide feedback.
