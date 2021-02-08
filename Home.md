@@ -1,12 +1,17 @@
 # Welcome to the E-ducation Wiki!
 
-### User Documents
+## User Documents
+### Getting Started
+1. [Creating an Account](https://github.com/ryangreenj/CSSeniorDesign/wiki/Creating-an-Account)
+2. [Creating a Course](https://github.com/ryangreenj/CSSeniorDesign/wiki/Creating-a-Course)
+
+### Using the System
 1. [Instructing a Course](https://github.com/ryangreenj/CSSeniorDesign/wiki/Instructing-a-Course)
 2. [Participating in a Course](https://github.com/ryangreenj/CSSeniorDesign/wiki/Participating-in-a-Course)
 3. [FAQ](https://github.com/ryangreenj/CSSeniorDesign/wiki/User-FAQ)
 
 
-### Development Documents
+## Development Documents
 1. [Members and Project Abstract](https://github.com/ryangreenj/CSSeniorDesign/wiki/Project-Abstract)
 2. [Project Description](https://github.com/ryangreenj/CSSeniorDesign/wiki/Project-Description)
 3. User Stories and Design Diagrams
