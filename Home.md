@@ -3,7 +3,8 @@
 ## User Documents
 ### Getting Started
 1. [Creating an Account](https://github.com/ryangreenj/CSSeniorDesign/wiki/Creating-an-Account)
-2. [Creating a Course](https://github.com/ryangreenj/CSSeniorDesign/wiki/Creating-a-Course)
+2. [Login to an Account](https://github.com/ryangreenj/CSSeniorDesign/wiki/Login-to-an-Account)
+3. [Creating a Course](https://github.com/ryangreenj/CSSeniorDesign/wiki/Creating-a-Course)
 
 ### Using the System
 1. [Instructing a Course](https://github.com/ryangreenj/CSSeniorDesign/wiki/Instructing-a-Course)
