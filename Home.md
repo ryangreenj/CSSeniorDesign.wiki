@@ -2,6 +2,8 @@
 
 ### User Documents
 1. [Instructing a Course](https://github.com/ryangreenj/CSSeniorDesign/wiki/Instructing-a-Course)
+2. [Participating in a Course](https://github.com/ryangreenj/CSSeniorDesign/wiki/Participating-in-a-Course)
+3. [FAQ](https://github.com/ryangreenj/CSSeniorDesign/wiki/User-FAQ)
 
 
 ### Development Documents
