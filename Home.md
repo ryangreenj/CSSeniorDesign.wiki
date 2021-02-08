@@ -5,6 +5,7 @@
 1. [Creating an Account](https://github.com/ryangreenj/CSSeniorDesign/wiki/Creating-an-Account)
 2. [Login to an Account](https://github.com/ryangreenj/CSSeniorDesign/wiki/Login-to-an-Account)
 3. [Creating a Course](https://github.com/ryangreenj/CSSeniorDesign/wiki/Creating-a-Course)
+4. [Creating a Session](https://github.com/ryangreenj/CSSeniorDesign/wiki/Creating-a-Session)
 
 ### Using the System
 1. [Instructing a Course](https://github.com/ryangreenj/CSSeniorDesign/wiki/Instructing-a-Course)
