@@ -111,7 +111,7 @@
                 "sessionIds": [
                     "<course_N_session_id_1>",
                     ...,
-                    "course_N_session_id_N"
+                    "<course_N_session_id_N>"
                 ]
             }
         ]
@@ -125,3 +125,32 @@
  - Response: 
    - Code: CREATED - 201
    - Body: TODO - RETURN CourseResponse
+### GET - /course/session
+ - Purpose: Get sessions from session ids
+ - Request:
+   - Headers: `{Content-Type: application/json, Authorization: Bearer <jwt>}`
+   - Body: `{"ids":["<session_id_1>",...,"<session_id_N>"]}`
+ - Response: 
+   - Code: OK - 200
+   - Body:
+        ```
+        [
+            {
+                "id": "<session_id_1>",
+                "sessionName": "<session_name_1>",
+                "promptletIds": [
+                    "<session_1_promptlet_id_1>"
+                ]
+            },
+            ...,
+            {
+                "id": "<session_id_N>",
+                "sessionName": "<session_name_N>",
+                "promptletIds": [
+                    "<session_N_promptlet_id_1>",
+                    ...,
+                    "<session_N_promptlet_id_N>"
+                ]
+            }
+        ]
+        ```
