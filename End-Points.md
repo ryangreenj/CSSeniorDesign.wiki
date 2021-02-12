@@ -154,3 +154,82 @@
             }
         ]
         ```
+## Promptlet
+### POST - /course/session/promptlet
+ - Purpose: Create new promptlet
+ - Request:
+   - Headers: `{Content-Type: application/json, Authorization: Bearer <jwt>}`
+   - Body: 
+        ```
+        {
+             "sessionId": "<session_id>",
+             "prompt": "<prompt>",
+             "promptlet_type": "OPEN_RESPONSE" | "MULTI_RESPONSE" | "MULTI_CHOICE" | "SLIDER",
+             "answerPool": [
+                 "<answer_1>",
+                 ... ,
+                 "<answer_N>"
+             ],
+             "correctAnswer": [
+                 "<correct_answer_1>",
+                 ... ,
+                 "<correct_answer_N>"
+             ]
+        }   
+        ```
+ - Response: 
+   - Code: CREATED - 201
+   - Body: <promptlet_id>
+### GET - /course/session/promptlet
+ - Purpose: Get list of promptlets by ids
+ - Request:
+   - Headers: `{Content-Type: application/json, Authorization: Bearer <jwt>}`
+   - Body: `{"ids":["<promptlet_id_1>",...,"<promptlet_id_N>"]}`
+ - Response: 
+   - Code: OK - 200
+   - Body: 
+        ```
+        [
+            {
+                "id": "<promptlet_id_1>",
+                "prompt": "<prompt_1>",
+                "promptlet_type": "OPEN_RESPONSE" | "MULTI_RESPONSE" | "MULTI_CHOICE" | "SLIDER",
+                "responsePool": [
+                     "<promptlet_1_response_1>",
+                     ... ,
+                     "<promptlet_1_response_N>"
+                ],
+                "correctAnswer": [
+                     "<promptlet_1_correct_answer_1>",
+                     ... ,
+                     "<promptlet_1_correct_answer_N>"
+                ],
+                "userResponses": [
+                     "<promptlet_1_user_response_1>",
+                     ... ,
+                     "<promptlet_1_user_response_N>"
+                ]
+            },
+            ...,
+            {
+                "id": "<promptlet_id_N>",
+                "prompt": "<prompt_N>",
+                "promptlet_type": "OPEN_RESPONSE" | "MULTI_RESPONSE" | "MULTI_CHOICE" | "SLIDER",
+                "responsePool": [
+                     "<promptlet_N_response_1>",
+                     ... ,
+                     "<promptlet_N_response_N>"
+                ],
+                "correctAnswer": [
+                     "<promptlet_N_correct_answer_1>",
+                     ... ,
+                     "<promptlet_N_correct_answer_N>"
+                ],
+                "userResponses": [
+                     "<promptlet_N_user_response_1>",
+                     ... ,
+                     "<promptlet_N_user_response_N>"
+                ]
+            }
+        ]
+        ```
