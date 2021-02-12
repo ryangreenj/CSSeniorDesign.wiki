@@ -275,7 +275,7 @@
    - Code: OK - 200
    - Body: None
 ### POST - /profile/create
- - Purpose: Join a course that you have created
+ - Purpose: Join a course that you have created or are an administrator for 
  - Request:
    - Headers: `{Content-Type: application/json, Authorization: Bearer <jwt>}`
    - Body: `{"profileId":<profile_id>, "courseId":<course_id>}`
