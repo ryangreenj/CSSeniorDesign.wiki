@@ -179,7 +179,7 @@
         ```
  - Response: 
    - Code: CREATED - 201
-   - Body: <promptlet_id>
+   - Body: `<promptlet_id>`
 ### GET - /course/session/promptlet
  - Purpose: Get list of promptlets by ids
  - Request:
@@ -233,3 +233,52 @@
             }
         ]
         ```
+## Profile
+### POST - /profile
+ - Purpose: Create new profile
+ - Request:
+   - Headers: `{Content-Type: application/json, Authorization: Bearer <jwt>}`
+   - Body: `{"username":<username>}`
+ - Response: 
+   - Code: CREATED - 201
+   - Body: `{"id":<profile_id>}`
+### GET - /profile
+ - Purpose: Get profile by id
+ - Request:
+   - Headers: `{Content-Type: application/json, Authorization: Bearer <jwt>}`
+   - Body: `{"id":<id>}`
+ - Response: 
+   - Code: OK - 200
+   - Body: 
+        ```
+        {
+            "id": "<id>",
+            "username": "<username>",
+            "coursesEnrolled": [
+                "<course_id_1",
+                ...,
+                "<course_id_N>
+            ],
+            "coursesOwned": [
+                "<course_id_1",
+                ...,
+                "<course_id_N>
+            ]
+        }
+        ```
+### POST - /profile/join
+ - Purpose: Join a course that has already been created
+ - Request:
+   - Headers: `{Content-Type: application/json, Authorization: Bearer <jwt>}`
+   - Body: `{"profileId":<profile_id>, "courseId":<course_id>}`
+ - Response: 
+   - Code: OK - 200
+   - Body: None
+### POST - /profile/create
+ - Purpose: Join a course that you have created
+ - Request:
+   - Headers: `{Content-Type: application/json, Authorization: Bearer <jwt>}`
+   - Body: `{"profileId":<profile_id>, "courseId":<course_id>}`
+ - Response: 
+   - Code: OK - 200
+   - Body: None
