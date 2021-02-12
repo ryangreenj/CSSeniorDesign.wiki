@@ -28,6 +28,7 @@
    - Body: `{"username": "<user_name>","password":"<pasword>"}`
  - Response: 
    - Code: CREATED - 201
+   - Body: `<id>`
 ### GET - /user/all
  - Purpose: Get list of all users
  - Request:
