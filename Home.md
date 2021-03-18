@@ -27,4 +27,5 @@
 8. [Professional Biographies](https://github.com/ryangreenj/CSSeniorDesign/wiki/Professional-Biographies)
 9. [Budget](https://github.com/ryangreenj/CSSeniorDesign/wiki/Budget)
 10. [End Points](https://github.com/ryangreenj/CSSeniorDesign/wiki/End-Points)
+11. [Database](https://github.com/ryangreenj/CSSeniorDesign/wiki/Database)
 11. [Appendix](https://github.com/ryangreenj/CSSeniorDesign/wiki/Appendix)
