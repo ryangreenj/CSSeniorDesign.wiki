@@ -1,9 +1,10 @@
 # Welcome to the E-ducation Wiki!
 
 ## Final Documents
-[Video Presentation](https://www.youtube.com/watch?v=t8fT4fS0WOk)
-[Poster](https://github.com/ryangreenj/CSSeniorDesign/blob/master/Assignments/Poster/Poster-Final.pdf)
-[Slide Deck](https://mailuc-my.sharepoint.com/:p:/g/personal/green2rj_mail_uc_edu/EV8du05BIfRJqO3v-9UBkygBZiM3-qDmWUYCuZChtQuI4A?e=kQqxUs)
+- [Video Presentation](https://www.youtube.com/watch?v=t8fT4fS0WOk)
+- [Poster](https://github.com/ryangreenj/CSSeniorDesign/blob/master/Assignments/Poster/Poster-Final.pdf)
+- [Slide Deck](https://mailuc-my.sharepoint.com/:p:/g/personal/green2rj_mail_uc_edu/EV8du05BIfRJqO3v-9UBkygBZiM3-qDmWUYCuZChtQuI4A?e=kQqxUs)
+
 ## User Documents
 ### Getting Started
 1. [Creating an Account](https://github.com/ryangreenj/CSSeniorDesign/wiki/Creating-an-Account)
