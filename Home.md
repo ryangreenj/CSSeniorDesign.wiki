@@ -1,9 +1,17 @@
 # Welcome to the E-ducation Wiki!
 
-## Final Documents
-- [Video Presentation](https://www.youtube.com/watch?v=t8fT4fS0WOk)
-- [Poster](https://github.com/ryangreenj/CSSeniorDesign/blob/master/Assignments/Poster/Poster-Final.pdf)
-- [Slide Deck](https://mailuc-my.sharepoint.com/:p:/g/personal/green2rj_mail_uc_edu/EV8du05BIfRJqO3v-9UBkygBZiM3-qDmWUYCuZChtQuI4A?e=kQqxUs)
+## Final Design Report
+1. [Project Description](https://github.com/ryangreenj/CSSeniorDesign/wiki/Project-Description)
+2. [User Interface Specification](https://github.com/ryangreenj/CSSeniorDesign/wiki/Design-Mockup)
+3. Test Plan and Results
+4. [User Manual](https://github.com/ryangreenj/CSSeniorDesign/wiki#user-documents)
+5. [Video Presentation](https://www.youtube.com/watch?v=t8fT4fS0WOk)
+6. [Slide Deck](https://mailuc-my.sharepoint.com/:p:/g/personal/green2rj_mail_uc_edu/EV8du05BIfRJqO3v-9UBkygBZiM3-qDmWUYCuZChtQuI4A?e=kQqxUs)
+7. [Poster](https://github.com/ryangreenj/CSSeniorDesign/blob/master/Assignments/Poster/Poster-Final.pdf)
+8. Assessments
+    1. [Initial Self-Assessments](https://github.com/ryangreenj/CSSeniorDesign/wiki/Self-Assessment-Essays)
+    2. Final Self-Assessments
+9. Summary of Hours
 
 ## User Documents
 ### Getting Started
