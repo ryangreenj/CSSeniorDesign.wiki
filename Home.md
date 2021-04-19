@@ -10,7 +10,7 @@
 7. [Poster](https://github.com/ryangreenj/CSSeniorDesign/blob/master/Assignments/Poster/Poster-Final.pdf)
 8. Assessments
     1. [Initial Self-Assessments](https://github.com/ryangreenj/CSSeniorDesign/wiki/Self-Assessment-Essays)
-    2. Final Self-Assessments
+    2. [Final Self-Assessments](https://github.com/ryangreenj/CSSeniorDesign/wiki/Final-Self-Assessments)
 9. Summary of Hours
 
 ## User Documents
