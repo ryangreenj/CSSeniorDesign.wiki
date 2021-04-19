@@ -38,15 +38,15 @@ For our project, we want to deliver a web-application that will act as a supplem
 To create these mockups, we used a free service called [projector.com](https://projector.com).
 
 ### Login/Main Screen
-
+![](https://github.com/ryangreenj/CSSeniorDesign/blob/master/Assignments/DesignMockup/scene-0.png)
 ### Educator Course Screen
-
+![](https://github.com/ryangreenj/CSSeniorDesign/blob/master/Assignments/DesignMockup/scene-1.png)
 ### Educator Lecture/Session Screen
-
+![](https://github.com/ryangreenj/CSSeniorDesign/blob/master/Assignments/DesignMockup/scene-2.png)
 ### Educator Data Analysis Screen
-
+![](https://github.com/ryangreenj/CSSeniorDesign/blob/master/Assignments/DesignMockup/scene-3.png)
 ### Student Course List Screen
-
+![](https://github.com/ryangreenj/CSSeniorDesign/blob/master/Assignments/DesignMockup/scene-4.png)
 ### Student Active Session Screen (Interact with prompts)
-
+![](https://github.com/ryangreenj/CSSeniorDesign/blob/master/Assignments/DesignMockup/scene-5.png)
 [Presentation <<](https://github.com/ryangreenj/CSSeniorDesign/wiki/Presentation) -- [Home](https://github.com/ryangreenj/CSSeniorDesign/wiki) -- [>> Self Assessment Essays](https://github.com/ryangreenj/CSSeniorDesign/wiki/Self-Assessment-Essays)
