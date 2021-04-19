@@ -1,4 +1,8 @@
 # E-ducation
+
+## Project Abstract (400 words)
+E-ducation is an application focused on allowing more methods for students and educators to interact in remote environments. Educators are presented with a dashboard where they can customize prompts to send to students. Students respond and educators get live feedback.
+
 ## Broad Statement
 Our aim for this project is to create an application to supplement remote/hybrid learning and address common issues and challenges that students and educators face in these environments.
 
