@@ -1,8 +1,10 @@
 # Appendix
 ## Shared Tasks
+### Fall Semester 2020
 - Weekly individual work on assignments (30-60 minutes)
 - Weekly meetings to discuss ideas and assignments (60-90 minutes)
 - Bi-weekly meeting with advisor (60 minutes)
+### Spring Semester 2021
 
 ## Advisor Meeting Notes
 ### September 21st, 2020
@@ -29,14 +31,17 @@
 - Consider flower plots to analyze what is currently possible, where there is a gap to fill.
 
 ## Ryan
+### Fall Semester 2020
 - Khan Academy web development courses and other learning (10+ hours)
 - Research issues and requirements (3 hours)
 - Research technology and implementation options (5 hours)
 - Iterate on user stories and design diagrams (2 hours)
 - Brainstorm and create interaction flow and [design mockups](https://github.com/ryangreenj/CSSeniorDesign/wiki/Design-Mockup) (4 hours)
 - Get started learning Angular and Spring development (5+ hours)
+### Spring Semester 2021
 
 ## Jake
+### Fall Semester 2020
 - Analyze common tools, for similarities and met requirements (1 hours)
 - Create start plots - Webex, Teams, Zoom, Kahoot (1 hours)
 - Iterate on user stories and design diagrams (2 hours)
@@ -46,6 +51,7 @@
 - Angular and Spring development study/refreshment (5 hours)
 - Start Angular project (3 hours)
 - Start Gradle project (3 hours)
+### Spring Semester 2021
 
 ## Resources Used
 - https://www.khanacademy.org/computing/computer-programming/html-css
