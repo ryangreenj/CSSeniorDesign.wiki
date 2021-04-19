@@ -9,9 +9,9 @@
 6. [Slide Deck](https://mailuc-my.sharepoint.com/:p:/g/personal/green2rj_mail_uc_edu/EV8du05BIfRJqO3v-9UBkygBZiM3-qDmWUYCuZChtQuI4A?e=kQqxUs)
 7. [Poster](https://github.com/ryangreenj/CSSeniorDesign/blob/master/Assignments/Poster/Poster-Final.pdf)
 8. Assessments
-    1. [Initial Self-Assessments](https://github.com/ryangreenj/CSSeniorDesign/wiki/Self-Assessment-Essays)
-    2. [Final Self-Assessments](https://github.com/ryangreenj/CSSeniorDesign/wiki/Final-Self-Assessments)
-9. Summary of Hours
+    - [Initial Self-Assessments](https://github.com/ryangreenj/CSSeniorDesign/wiki/Self-Assessment-Essays)
+    - [Final Self-Assessments](https://github.com/ryangreenj/CSSeniorDesign/wiki/Final-Self-Assessments)
+9. [Appendix](https://github.com/ryangreenj/CSSeniorDesign/wiki/Appendix)
 
 ## User Documents
 ### Getting Started
@@ -26,7 +26,7 @@
 3. [FAQ](https://github.com/ryangreenj/CSSeniorDesign/wiki/User-FAQ)
 
 
-## Development Documents
+## Development Documents (Fall 2020)
 1. [Members and Project Abstract](https://github.com/ryangreenj/CSSeniorDesign/wiki/Project-Abstract)
 2. [Project Description](https://github.com/ryangreenj/CSSeniorDesign/wiki/Project-Description)
 3. User Stories and Design Diagrams
