@@ -2,7 +2,7 @@
 
 ## Final Design Report
 1. [Project Description](https://github.com/ryangreenj/CSSeniorDesign/wiki/Project-Description)
-2. [User Interface Specification](https://github.com/ryangreenj/CSSeniorDesign/wiki/Design-Mockup)
+2. [User Interface Specification](https://github.com/ryangreenj/CSSeniorDesign/wiki/User-Interface-Specification)
 3. Test Plan and Results
 4. [User Manual](https://github.com/ryangreenj/CSSeniorDesign/wiki#user-documents)
 5. [Video Presentation](https://www.youtube.com/watch?v=t8fT4fS0WOk)
