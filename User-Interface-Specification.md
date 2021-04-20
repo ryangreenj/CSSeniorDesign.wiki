@@ -1,4 +1,34 @@
 # Interface Design
+Below we detail the final design of our User Interface, and compare it to our initial mockups beneath that.
+
+### Login/Home Screen
+This screen has remained consistent with out initial ideas.
+![](https://github.com/ryangreenj/CSSeniorDesign/blob/master/Assignments/UIFinal/Login.png)
+### Class List Screen
+Instead of separate student/instructor class types, we combined them and let both create/enroll in classes.
+![](https://github.com/ryangreenj/CSSeniorDesign/blob/master/Assignments/UIFinal/ClassList.png)
+### Owned Class Detail Screen
+This is the class detail page for owned classes, including enroll code and session list.
+![](https://github.com/ryangreenj/CSSeniorDesign/blob/master/Assignments/UIFinal/ClassDetail.png)
+### Session Detail Screen
+Details about the session, as well as the promptlet list for the session.
+![](https://github.com/ryangreenj/CSSeniorDesign/blob/master/Assignments/UIFinal/SessionDetail.png)
+### Create Promptlet Screen
+Dialog to create a promptlet with the different types available and live preview on the right.
+![](https://github.com/ryangreenj/CSSeniorDesign/blob/master/Assignments/UIFinal/CreatePromptlet.png)
+### Instructor/Student Side-by-Side
+Instructor/Class owner (left) making promptlets available and they appear in the student view to answer on the right.
+![](https://github.com/ryangreenj/CSSeniorDesign/blob/master/Assignments/UIFinal/InstructorStudentView.png)
+### Promptlet Results Screen
+Promptlet detail page, showing the promptlet and interactive result displays.
+![](https://github.com/ryangreenj/CSSeniorDesign/blob/master/Assignments/UIFinal/PromptletResults.png)
+### Student Class View
+Full student view of an enrolled class with four active promptlets.
+![](https://github.com/ryangreenj/CSSeniorDesign/blob/master/Assignments/UIFinal/StudentView.png)
+
+
+***
+
 
 # Design Mockup
 We have created a document describing the user interaction flows within our application. We have also created mock designs for our interface.
