@@ -5,3 +5,6 @@ Looking back at my individual assessment, what we were able to deliver aligns we
 
 ***
 ## Jake Carlson Final Self-Assessment
+Individually, I primarily contributed to the backend and dataflow throughout the entire application. The backend involved creating and structuring the project at the start of the year in order to allow for convenient development. Within the backend project, I was tasked with creating end points to pass data to the front end and creating unit tests to ensure that the backend worked properly. On the front end, I spent a majority of the time ensuring that data was updating properly throughout the web application.
+
+I have had a little bit of experience in developing applications using SpringBoot and Angular but doing the project without the help of senior developers gave me plenty of opportunities to learn things on my own. I learned a lot about the underlying tooling and configurations that are required to properly run services using both Spring and Angular. I had a lot of successes learning about how these frameworks operated but also struggled when making changes to how the projects were structured. This could involve anything from installing new packages to creating new modules, but it always seems to slow me up more than the other facets of our development. 
