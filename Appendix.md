@@ -5,6 +5,9 @@
 - Weekly meetings to discuss ideas and assignments (60-90 minutes)
 - Bi-weekly meeting with advisor (60 minutes)
 ### Spring Semester 2021
+- At-least weekly meetings to discuss ideas and progress (1-2 hours)
+- Bi-weekly meeting with advisor (30-60 minutes)
+- Weekly project implementation and assignment work (5-10+ hours)
 
 ## Advisor Meeting Notes
 ### September 21st, 2020
@@ -30,20 +33,37 @@
 - Shared presentation.
 - Consider flower plots to analyze what is currently possible, where there is a gap to fill.
 
-## Ryan
-### Fall Semester 2020
+### January 25th, 2021
+- Discussed progress over winter break.
+- Talked about next tasks, starting implementation.
+
+### February 8th, 2021
+- Shared barebones of front-end and back-end working.
+- Discussion of narrowing scope. Focus on new, specific features instead of ones like complex secure login system.
+- Talk about which parts we are working on next.
+- Work for a few weeks and meet again if anything comes up.
+
+### March 5th, 2021
+- Shared working version of most components implemented. Unstyled but functionality is there.
+- Consider carefully what last features we want to squeeze in before the deadline.
+- Next few weeks will be bug fixing and styling.
+
+### March 22nd, 2021
+- Share working, styled demo with all functionality we wanted to implement.
+- Discussion on final tasks and wrapping up before the expo.
+- Share the video and poster links when they are available.
+
+## Ryan Individual Tasks
 - Khan Academy web development courses and other learning (10+ hours)
 - Research issues and requirements (3 hours)
 - Research technology and implementation options (5 hours)
 - Iterate on user stories and design diagrams (2 hours)
 - Brainstorm and create interaction flow and [design mockups](https://github.com/ryangreenj/CSSeniorDesign/wiki/Design-Mockup) (4 hours)
 - Get started learning Angular and Spring development (5+ hours)
-### Spring Semester 2021
 
-## Jake
-### Fall Semester 2020
+## Jake Individual Tasks
 - Analyze common tools, for similarities and met requirements (1 hours)
-- Create start plots - Webex, Teams, Zoom, Kahoot (1 hours)
+- Create star plots - Webex, Teams, Zoom, Kahoot (1 hours)
 - Iterate on user stories and design diagrams (2 hours)
 - Investigated mobile devices feasibility (2 hours) 
 - Design User Interflow (2 hours)
@@ -51,7 +71,6 @@
 - Angular and Spring development study/refreshment (5 hours)
 - Start Angular project (3 hours)
 - Start Gradle project (3 hours)
-### Spring Semester 2021
 
 ## Resources Used
 - https://www.khanacademy.org/computing/computer-programming/html-css
